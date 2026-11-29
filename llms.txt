@@ -28,6 +28,7 @@
 - **Autonomous Data Analyst (ADA)**: Production 7-agent autonomous tabular intelligence and AutoML system delivering **100% verified numerical grounding**, zero arbitrary code execution, automated executive PDF/PPTX reports in under 25s, and a **590-test suite passing at 100%**. Live Cloud Demo: https://autonomous--data--analyst.streamlit.app/ | Repository: https://github.com/aakash1552005/Autonomous-Data-Analyst
 
 ## Honors & Open Source Achievements
+- **IEEE Publication (ICACT 2026)**: Published *"Smart Public Nutrition Deficiency Tracking System: A Cloud-Based AI Platform for Child Malnutrition Surveillance"* in IEEE Xplore (https://ieeexplore.ieee.org/abstract/document/11748707 | DOI: https://doi.org/10.1109/ICACT70625.2026.11748707).
 - **Kaggle Competitions**: Achieved **Global Rank 314 / 2,432 (Top 13% Globally)** with score **0.80944** on Kaggle Spaceship Titanic using a 5-fold Stratified LightGBM + CatBoost ensemble.
 - **Open-Source Maintainer**: Author and maintainer of `rerunner` (v0.3.5 on PyPI), featured on Hacker News (Show HN).
 - **Upstream Open-Source Contributions**: 1,000+ GitHub contributions with merged pull requests to leading AI repositories, including **Linux Foundation AI (`kedro-plugins`)**, **sktime**, **Hugging Face (`accelerate`)**, and **ZenML**.

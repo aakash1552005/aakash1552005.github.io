@@ -43,6 +43,7 @@ Aakash S S is an AI & Machine Learning Engineer, MLOps Engineer, and Data Scient
   - Engineered an SMS spam classifier on 5,572 messages using NLTK preprocessing and TF-IDF feature extraction; benchmarked Naive Bayes, Logistic Regression, and SVM, achieving 98% accuracy with SVM.
 
 ## Honors & Open Source Achievements
+- **IEEE Publication (ICACT 2026)**: Published *"Smart Public Nutrition Deficiency Tracking System: A Cloud-Based AI Platform for Child Malnutrition Surveillance"* in IEEE Xplore (https://ieeexplore.ieee.org/abstract/document/11748707 | DOI: https://doi.org/10.1109/ICACT70625.2026.11748707).
 - **Kaggle Spaceship Titanic Competition**: Global Rank 314 / 2,432 (Top 13% Globally) with score 0.80944 using a 5-fold Stratified LightGBM + CatBoost ensemble with domain feature engineering.
 - **Open-Source Package Author**: Creator and maintainer of `rerunner` (v0.3.5 on PyPI), an open-source flight recorder for AI agents featured on Hacker News (Show HN).
 - **Upstream Open-Source Contributions**: 1,000+ GitHub contributions with merged pull requests to leading AI repositories, including **Linux Foundation AI (`kedro-plugins`)**, **sktime**, **Hugging Face (`accelerate`)**, and **ZenML**.
